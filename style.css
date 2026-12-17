@@ -1011,7 +1011,41 @@ main#main { padding: 1.1rem 0 2.4rem; }
   .panel-head { align-items: flex-start; }
   .pill-link { white-space: normal; }
   .check-list { grid-template-columns: 1fr; }
-  .ai-table { min-width: 620px; }
+  .ai-table-wrap { overflow-x: visible; }
+  .ai-table { min-width: 0; }
+  .ai-table thead { display: none; }
+  .ai-table,
+  .ai-table tbody,
+  .ai-table tr,
+  .ai-table th,
+  .ai-table td { display: block; width: auto; }
+  .ai-table tr {
+    padding: 0.75rem 0.85rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .ai-table tbody tr:last-child { border-bottom: 0; }
+  .ai-table tbody th {
+    font-size: 0.95rem;
+    white-space: normal;
+    padding: 0 0 0.45rem;
+    border-bottom: 0;
+  }
+  .ai-table td {
+    padding: 0.3rem 0 0;
+    border-bottom: 0;
+    text-align: left;
+  }
+  .ai-table td.num { text-align: left; }
+  .ai-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.05rem;
+  }
 }
 
 @media (max-width: 380px) {

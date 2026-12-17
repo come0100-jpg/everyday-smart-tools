@@ -914,19 +914,23 @@
       tr.appendChild(th);
 
       var free = document.createElement('td');
+      free.setAttribute('data-label', 'Free plan');
       free.textContent = r.free;
       tr.appendChild(free);
 
       var paid = document.createElement('td');
       paid.className = 'num';
+      paid.setAttribute('data-label', 'Paid from');
       paid.textContent = r.paid;
       tr.appendChild(paid);
 
       var strong = document.createElement('td');
+      strong.setAttribute('data-label', 'Strong at');
       strong.textContent = r.strong;
       tr.appendChild(strong);
 
       var watch = document.createElement('td');
+      watch.setAttribute('data-label', 'Watch out');
       watch.textContent = r.watch;
       tr.appendChild(watch);
 
