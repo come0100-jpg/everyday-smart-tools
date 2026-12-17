@@ -758,13 +758,13 @@ main#main { padding: 1.1rem 0 2.4rem; }
 .site-footer {
   border-top: 1px solid var(--line);
   background: var(--surface);
-  padding: 2rem 0 2.4rem;
+  padding: 2rem 0 1.6rem;
   margin-top: 1.5rem;
 }
 .footer-inner {
   display: grid;
-  grid-template-columns: 1.1fr 1.4fr auto;
-  gap: 1rem 2rem;
+  grid-template-columns: 1.05fr 1.2fr 0.85fr;
+  gap: 1.2rem 2rem;
   align-items: start;
 }
 .footer-brand {
@@ -774,14 +774,66 @@ main#main { padding: 1.1rem 0 2.4rem; }
   font-size: 1.05rem;
 }
 .footer-text { margin: 0; font-size: 0.86rem; color: var(--muted); }
+.footer-links-title {
+  margin: 0 0 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+.footer-links ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.28rem; }
+.footer-links a { font-size: 0.86rem; font-weight: 600; text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
 .footer-note { margin: 0; font-size: 0.8rem; color: var(--muted); line-height: 1.55; }
-.footer-copy { margin: 0; font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-top: 1.4rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+.footer-copy { margin: 0; font-size: 0.78rem; color: var(--muted); }
+
+/* ---------- Footer: store column ---------- */
+
+.footer-note { grid-column: 1 / -1; padding-top: 1rem; border-top: 1px solid var(--line); }
+.footer-downloads .footer-note-inline {
+  margin: 0 0 0.55rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.footer-downloads ul { gap: 0.4rem; }
+.footer-downloads li { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
+.footer-downloads a { font-weight: 600; }
+.price-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.05rem 0.45rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.footer-downloads .store-link {
+  margin-top: 0.15rem;
+  font-size: 0.82rem;
+  color: var(--accent-strong);
+  text-decoration: none;
+}
+.footer-downloads .store-link:hover { text-decoration: underline; }
 
 /* ---------- Responsive ---------- */
 
 @media (max-width: 960px) {
   .tool-grid { grid-template-columns: 1fr; }
   .footer-inner { grid-template-columns: 1fr; gap: 0.9rem; }
+  .footer-note { grid-column: auto; }
   .footer-copy { white-space: normal; }
 }
 
