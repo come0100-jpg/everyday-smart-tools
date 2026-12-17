@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="7sjiQkniqBEq8O-aoL6-lUir7AMXsJ01keIUMbL_LYg">
-  <title>Everyday Smart Tools — Free Electricity, Charging, Korea Budget &amp; Unit Price Calculators</title>
-  <meta name="description" content="Four free, instant calculators from Everyday Smart Living: electricity cost &amp; standby power, USB-C charging time, Korea trip daily budget, and discount &amp; unit price comparison. No sign-up, nothing uploaded.">
+  <title>Everyday Smart Tools — Free Electricity, Charging, Korea Budget, Unit Price &amp; AI Subscription Calculators</title>
+  <meta name="description" content="Five free, instant calculators from Everyday Smart Living: electricity cost &amp; standby power, USB-C charging time, Korea trip daily budget, discount &amp; unit price comparison, and an AI subscription cost planner. No sign-up, nothing uploaded.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://come0100-jpg.github.io/everyday-smart-tools/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Everyday Smart Tools">
   <meta property="og:title" content="Everyday Smart Tools — Small calculators for smarter everyday decisions">
-  <meta property="og:description" content="Free electricity cost, USB-C charging time, Korea trip budget, and unit price calculators — from the Everyday Smart Living Blog.">
+  <meta property="og:description" content="Free electricity cost, USB-C charging time, Korea trip budget, unit price, and AI subscription cost calculators — from the Everyday Smart Living Blog.">
   <meta property="og:url" content="https://come0100-jpg.github.io/everyday-smart-tools/">
   <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#0f766e">
@@ -27,7 +27,7 @@
     "operatingSystem": "Any",
     "browserRequirements": "Requires JavaScript",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "description": "Free everyday calculators: electricity cost and standby power, USB-C charging time, Korea trip daily budget, and discount and unit price comparison.",
+    "description": "Free everyday calculators: electricity cost and standby power, USB-C charging time, Korea trip daily budget, discount and unit price comparison, and an AI subscription and tool cost planner.",
     "publisher": { "@type": "Organization", "name": "Everyday Smart Living", "url": "https://everydaysmartliving-tips.blogspot.com" }
   }
   </script>
@@ -55,7 +55,7 @@
   <section class="hero container" id="top">
     <p class="eyebrow">Free · No sign-up · Runs entirely in your browser</p>
     <h1>Small calculators for smarter everyday decisions.</h1>
-    <p class="lede">Estimate your electricity bill, a USB-C charging time, a Korea trip budget, or the real price per unit — instantly. Your inputs never leave this page.</p>
+    <p class="lede">Estimate your electricity bill, a USB-C charging time, a Korea trip budget, the real price per unit, or what your AI subscriptions add up to — instantly. Your inputs never leave this page.</p>
   </section>
 
   <nav class="tool-tabs container" aria-label="Calculators">
@@ -75,6 +75,10 @@
       <button class="tab" id="tab-discount" role="tab" aria-selected="false" aria-controls="panel-discount" tabindex="-1" type="button">
         <span class="tab-icon" aria-hidden="true">🏷️</span>
         <span class="tab-label">Discount &amp; Unit Price</span>
+      </button>
+      <button class="tab" id="tab-ai" role="tab" aria-selected="false" aria-controls="panel-ai" tabindex="-1" type="button">
+        <span class="tab-icon" aria-hidden="true">🤖</span>
+        <span class="tab-label">AI Cost &amp; Picker</span>
       </button>
     </div>
   </nav>
@@ -653,6 +657,143 @@
       </details>
     </section>
 
+    <!-- ============================================================ -->
+    <!-- 5. AI Subscription & Tool Cost Calculator                    -->
+    <!-- ============================================================ -->
+    <section class="tool-panel" id="panel-ai" role="tabpanel" aria-labelledby="tab-ai" tabindex="0" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="kicker">Tool 05</p>
+          <h2>AI Subscription &amp; Tool Cost Calculator</h2>
+          <p class="panel-desc">Add up what your AI subscriptions really cost — per month, per year, per day — and see which tool fits the job you actually have. US list prices checked 17 December 2026.</p>
+        </div>
+        <a class="pill-link" href="https://everydaysmartliving-tips.blogspot.com" target="_blank" rel="noopener">
+          Everyday Smart Living Blog <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="tool-grid">
+        <form class="card inputs" id="form-ai" novalidate>
+          <h3 class="card-title">Your AI stack</h3>
+          <p class="field-hint ai-lead-hint">Tick every subscription you pay for. Prices are per seat, in US dollars, before tax.</p>
+          <div id="ai-sub-groups"></div>
+
+          <label class="field" for="ai-people">
+            <span class="field-label">Shared by</span>
+            <span class="input-wrap">
+              <input id="ai-people" name="people" type="number" min="1" max="6" step="1" value="1" inputmode="numeric">
+              <span class="unit">people</span>
+            </span>
+            <span class="field-hint">Most plans are one person. Google AI plans can be shared with up to five others and Microsoft 365 Premium with up to five, which changes the cost per person.</span>
+          </label>
+        </form>
+
+        <div class="card results" aria-live="polite">
+          <p class="result-label">Your AI subscriptions</p>
+          <p class="result-main"><span id="ai-monthly">$0</span><span class="result-sub">per month</span></p>
+
+          <div class="stat-grid">
+            <div class="stat">
+              <span class="stat-label">Per year</span>
+              <strong id="ai-yearly">$0</strong>
+              <span class="stat-sub" id="ai-yearly-note">billed monthly</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Per day</span>
+              <strong id="ai-daily">$0</strong>
+              <span class="stat-sub">across the year</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Per person</span>
+              <strong id="ai-perperson">$0</strong>
+              <span class="stat-sub" id="ai-perperson-note">just you</span>
+            </div>
+          </div>
+
+          <div class="callout" id="ai-annual-callout" hidden>
+            <span class="callout-title">Yearly billing would save</span>
+            <strong id="ai-annual-saving">$0</strong>
+            <span class="callout-sub" id="ai-annual-detail">across the plans that offer it</span>
+          </div>
+
+          <div id="ai-picks-wrap" hidden>
+            <h4 class="sub-title">What you ticked</h4>
+            <div class="table-wrap">
+              <table class="data-table compact ai-picks-table">
+                <caption class="sr-only">Selected AI subscriptions and their prices</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Tool</th>
+                    <th scope="col" class="num">Monthly</th>
+                    <th scope="col" class="num">Yearly option</th>
+                  </tr>
+                </thead>
+                <tbody id="ai-picks-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="tipbox" id="ai-tipbox">
+            <p class="tipbox-title" id="ai-tipbox-title">Where you could save</p>
+            <ul class="tips" id="ai-tips"></ul>
+          </div>
+
+          <p class="fine-print" id="ai-fine">List prices in USD, excluding tax; your region may add VAT and charge differently. Yearly figures assume 12 monthly payments — switch to annual billing only where a plan offers it.</p>
+        </div>
+      </div>
+
+      <div class="card ai-purpose-card">
+        <div class="purpose-head">
+          <p class="kicker">Tool 05 · Quick comparison</p>
+          <h3 class="card-title">Which AI tool for which job?</h3>
+          <p class="panel-desc">Pick what you need it for. Free allowances, starting prices, strengths and the catch — one row per tool.</p>
+        </div>
+        <div class="chip-row" role="group" aria-label="Choose what you need the AI tool for" id="ai-purpose-chips">
+          <button class="chip" type="button" data-purpose="writing" aria-pressed="true">Writing &amp; research</button>
+          <button class="chip" type="button" data-purpose="coding" aria-pressed="false">Coding</button>
+          <button class="chip" type="button" data-purpose="visual" aria-pressed="false">Images, design &amp; video</button>
+          <button class="chip" type="button" data-purpose="free" aria-pressed="false">Free to start</button>
+        </div>
+
+        <div class="table-wrap ai-table-wrap">
+          <table class="data-table ai-table">
+            <caption class="sr-only" id="ai-purpose-caption">AI tools compared for writing and research</caption>
+            <thead>
+              <tr>
+                <th scope="col">Tool</th>
+                <th scope="col">Free plan</th>
+                <th scope="col" class="num">Paid from</th>
+                <th scope="col">Strong at</th>
+                <th scope="col">Watch out</th>
+              </tr>
+            </thead>
+            <tbody id="ai-purpose-body"></tbody>
+          </table>
+        </div>
+        <p class="fine-print" id="ai-purpose-note"></p>
+      </div>
+
+      <details class="notes card ai-sources">
+        <summary>Prices, sources and how this adds up</summary>
+        <div class="notes-body">
+          <p><strong>Monthly total</strong> = the sum of the plans you ticked, at their US list price. <strong>Per year</strong> = monthly × 12. <strong>Per day</strong> = per year ÷ 365. <strong>Per person</strong> = the monthly total ÷ the number of people you enter (only where a plan may actually be shared).</p>
+          <p>List prices in US dollars, before tax, read from each provider's own pricing page on <strong>17 December 2026</strong>. These are the US prices; other countries show different amounts and add tax or VAT at checkout. AI pricing changes often — confirm on the provider's page before you subscribe, and re-check after any plan change.</p>
+          <ul class="source-list">
+            <li><a href="https://chatgpt.com/pricing/" target="_blank" rel="noopener">ChatGPT pricing</a> — Free, Go $8, Plus $20, Pro from $100; no annual billing on Plus (OpenAI Help Center, updated 16 Dec 2026)</li>
+            <li><a href="https://claude.com/pricing" target="_blank" rel="noopener">Claude pricing</a> — Free, Pro $20/mo or $200/yr, Max $100, Ultra $200</li>
+            <li><a href="https://one.google.com/about/google-ai-plans/" target="_blank" rel="noopener">Google AI plans</a> — AI Plus $4.99, AI Pro $19.99, AI Ultra from $99.99</li>
+            <li><a href="https://www.perplexity.ai/pricing" target="_blank" rel="noopener">Perplexity pricing</a> — Free, Pro $20/mo (about $17/mo billed yearly), Max $200</li>
+            <li><a href="https://www.midjourney.com/pricing" target="_blank" rel="noopener">Midjourney pricing</a> — Basic $10, Standard $30, Pro $60, Mega $120; 20% off billed yearly; no free plan</li>
+            <li><a href="https://www.canva.com/pricing/" target="_blank" rel="noopener">Canva pricing</a> — Free, Pro $18/mo or $144/yr, Business $25 per person</li>
+            <li><a href="https://runway.com/pricing" target="_blank" rel="noopener">Runway pricing</a> — Free (125 one-time credits), Standard $15, Pro $35, Max $95; 20% off billed yearly</li>
+            <li><a href="https://cursor.com/pricing" target="_blank" rel="noopener">Cursor / Grok Build pricing</a> — Cursor is now sold through The X Subscription: Free, Plus $8, Premium $30, Super $100, Ultra $200. Existing Cursor Pro subscribers keep their $20 plan</li>
+            <li><a href="https://www.microsoft.com/en-us/copilot/solutions/individuals" target="_blank" rel="noopener">Microsoft 365 with Copilot</a> — Personal $9.99, Premium $19.99, Pro $99.99</li>
+          </ul>
+          <p>Prices and plan names in this tool are trademarks of their owners, listed for comparison only. Nothing on this page is a recommendation to buy, and no subscription link here is an affiliate link.</p>
+        </div>
+      </details>
+    </section>
+
   </main>
 
   <footer class="site-footer">
@@ -679,7 +820,7 @@
           <li><a href="https://come0100-jpg.github.io/quick-file-converter/" target="_blank" rel="noopener">Quick File Converter</a></li>
         </ul>
       </div>
-      <p class="footer-note">Estimates are for planning only — electricity rates, exchange rates and device charging behavior vary. Your inputs stay in your browser and are never uploaded or saved. The download links above are a small shop from the same studio; they open Gumroad and nothing about your input is shared with it.</p>
+      <p class="footer-note">Estimates are for planning only — electricity rates, exchange rates, device charging behavior and AI subscription prices all vary and change. Your inputs stay in your browser and are never uploaded or saved. The download links above are a small shop from the same studio; they open Gumroad and nothing about your input is shared with it.</p>
     </div>
     <div class="container footer-bottom">
       <p class="footer-copy">© <span id="year">2026</span> Everyday Smart Living</p>
