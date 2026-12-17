@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everyday Smart Tools — Free Electricity, Charging, Korea Budget &amp; Unit Price Calculators</title>
+  <meta name="description" content="Four free, instant calculators from Everyday Smart Living: electricity cost &amp; standby power, USB-C charging time, Korea trip daily budget, and discount &amp; unit price comparison. No sign-up, nothing uploaded.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://come0100-jpg.github.io/everyday-smart-tools/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Everyday Smart Tools">
+  <meta property="og:title" content="Everyday Smart Tools — Small calculators for smarter everyday decisions">
+  <meta property="og:description" content="Free electricity cost, USB-C charging time, Korea trip budget, and unit price calculators — from the Everyday Smart Living Blog.">
+  <meta property="og:url" content="https://come0100-jpg.github.io/everyday-smart-tools/">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EES%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Everyday Smart Tools",
+    "url": "https://come0100-jpg.github.io/everyday-smart-tools/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Free everyday calculators: electricity cost and standby power, USB-C charging time, Korea trip daily budget, and discount and unit price comparison.",
+    "publisher": { "@type": "Organization", "name": "Everyday Smart Living", "url": "https://everydaysmartliving-tips.blogspot.com" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to calculators</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Everyday Smart Tools home">
+        <span class="brand-mark" aria-hidden="true">ES</span>
+        <span class="brand-text">
+          <span class="brand-name">Everyday Smart Tools</span>
+          <span class="brand-tag">by Everyday Smart Living</span>
+        </span>
+      </a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <span class="theme-label" id="theme-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero container" id="top">
+    <p class="eyebrow">Free · No sign-up · Runs entirely in your browser</p>
+    <h1>Small calculators for smarter everyday decisions.</h1>
+    <p class="lede">Estimate your electricity bill, a USB-C charging time, a Korea trip budget, or the real price per unit — instantly. Your inputs never leave this page.</p>
+  </section>
+
+  <nav class="tool-tabs container" aria-label="Calculators">
+    <div class="tablist" role="tablist" aria-label="Choose a calculator">
+      <button class="tab" id="tab-electricity" role="tab" aria-selected="true" aria-controls="panel-electricity" type="button">
+        <span class="tab-icon" aria-hidden="true">⚡</span>
+        <span class="tab-label">Electricity Cost</span>
+      </button>
+      <button class="tab" id="tab-usbc" role="tab" aria-selected="false" aria-controls="panel-usbc" tabindex="-1" type="button">
+        <span class="tab-icon" aria-hidden="true">🔌</span>
+        <span class="tab-label">USB-C Charging Time</span>
+      </button>
+      <button class="tab" id="tab-budget" role="tab" aria-selected="false" aria-controls="panel-budget" tabindex="-1" type="button">
+        <span class="tab-icon" aria-hidden="true">🗺️</span>
+        <span class="tab-label">Korea Trip Budget</span>
+      </button>
+      <button class="tab" id="tab-discount" role="tab" aria-selected="false" aria-controls="panel-discount" tabindex="-1" type="button">
+        <span class="tab-icon" aria-hidden="true">🏷️</span>
+        <span class="tab-label">Discount &amp; Unit Price</span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main" class="container">
+
+    <!-- ============================================================ -->
+    <!-- 1. Electricity Cost & Standby Power Calculator               -->
+    <!-- ============================================================ -->
+    <section class="tool-panel" id="panel-electricity" role="tabpanel" aria-labelledby="tab-electricity" tabindex="0">
+      <div class="panel-head">
+        <div>
+          <p class="kicker">Tool 01</p>
+          <h2>Electricity Cost &amp; Standby Power Calculator</h2>
+          <p class="panel-desc">Find out what an appliance costs to run — including the quiet hours when it sits plugged in, drawing standby power.</p>
+        </div>
+        <a class="pill-link" href="https://everydaysmartliving-tips.blogspot.com/2026/12/smart-plugs-and-energy-monitors-how-to.html" target="_blank" rel="noopener">
+          Related guide: Smart Plugs &amp; Energy Monitors <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="tool-grid">
+        <form class="card inputs" id="form-electricity" novalidate>
+          <h3 class="card-title">Your appliance</h3>
+
+          <label class="field" for="e-watts">
+            <span class="field-label">Power while running</span>
+            <span class="input-wrap">
+              <input id="e-watts" name="watts" type="number" min="0" step="any" value="100" inputmode="decimal">
+              <span class="unit">W</span>
+            </span>
+          </label>
+
+          <label class="field" for="e-hours">
+            <span class="field-label">Hours used per day</span>
+            <span class="input-wrap">
+              <input id="e-hours" name="hours" type="number" min="0" max="24" step="any" value="4" inputmode="decimal">
+              <span class="unit">h / day</span>
+            </span>
+          </label>
+
+          <label class="field" for="e-standby">
+            <span class="field-label">Standby power (when idle)</span>
+            <span class="input-wrap">
+              <input id="e-standby" name="standby" type="number" min="0" step="any" value="3" inputmode="decimal">
+              <span class="unit">W</span>
+            </span>
+            <span class="field-hint">Often 1–10 W for TVs, consoles, chargers and set-top boxes. Enter 0 if it is truly switched off at the wall.</span>
+          </label>
+
+          <label class="field" for="e-rate">
+            <span class="field-label">Electricity rate</span>
+            <span class="input-wrap">
+              <span class="prefix">$</span>
+              <input id="e-rate" name="rate" type="number" min="0" step="any" value="0.17" inputmode="decimal">
+              <span class="unit">/ kWh</span>
+            </span>
+            <span class="field-hint">Use the rate from your own bill (in USD per kWh).</span>
+          </label>
+        </form>
+
+        <div class="card results" aria-live="polite">
+          <p class="result-label">Estimated running cost</p>
+          <p class="result-main"><span id="e-year-cost">$28.54</span><span class="result-sub">per year</span></p>
+
+          <div class="stat-grid">
+            <div class="stat">
+              <span class="stat-label">Per day</span>
+              <strong id="e-day-cost">$0.08</strong>
+              <span class="stat-sub" id="e-day-kwh">0.46 kWh</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Per month</span>
+              <strong id="e-month-cost">$2.35</strong>
+              <span class="stat-sub" id="e-month-kwh">13.8 kWh</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Per year</span>
+              <strong id="e-year-kwh-wrap">$28.54</strong>
+              <span class="stat-sub" id="e-year-kwh">167.9 kWh</span>
+            </div>
+          </div>
+
+          <div class="callout" id="e-standby-callout">
+            <span class="callout-title">Standby is costing you</span>
+            <strong id="e-standby-year">$3.72</strong>
+            <span class="callout-sub" id="e-standby-detail">21.9 kWh per year · 13% of the total</span>
+          </div>
+
+          <p class="breakdown-line" id="e-breakdown">Running: 0.40 kWh/day · Standby: 0.06 kWh/day (20 idle hours)</p>
+        </div>
+      </div>
+
+      <details class="notes card">
+        <summary>How this is calculated</summary>
+        <div class="notes-body">
+          <p><strong>Daily energy</strong> = (running watts × hours used + standby watts × idle hours) ÷ 1,000, where idle hours = 24 − hours used. <strong>Cost</strong> = kWh × your rate.</p>
+          <p>Monthly figures assume 30 days and yearly figures assume 365 days. A 10 W load running around the clock uses 0.24 kWh a day — 7.2 kWh a month. Real bills also include fixed charges, tiered rates and taxes, so treat this as a solid estimate rather than an exact invoice.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 2. USB-C Charging Time Estimator                             -->
+    <!-- ============================================================ -->
+    <section class="tool-panel" id="panel-usbc" role="tabpanel" aria-labelledby="tab-usbc" tabindex="0" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="kicker">Tool 02</p>
+          <h2>USB-C Charging Time Estimator</h2>
+          <p class="panel-desc">Estimate how long a full 0 → 100% charge should take from your battery capacity and charger output, with an efficiency allowance.</p>
+        </div>
+        <a class="pill-link" href="https://everydaysmartliving-tips.blogspot.com/2026/12/usb-c-chargers-and-cables-how-to-choose.html" target="_blank" rel="noopener">
+          Related guide: USB-C Chargers &amp; Cables <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="tool-grid">
+        <form class="card inputs" id="form-usbc" novalidate>
+          <h3 class="card-title">Battery &amp; charger</h3>
+
+          <div class="field-row">
+            <label class="field" for="c-capacity">
+              <span class="field-label">Battery capacity</span>
+              <span class="input-wrap">
+                <input id="c-capacity" name="capacity" type="number" min="0" step="any" value="5000" inputmode="decimal">
+                <span class="unit" id="c-capacity-unit">mAh</span>
+              </span>
+            </label>
+
+            <label class="field field-compact" for="c-unit">
+              <span class="field-label">Unit</span>
+              <span class="select-wrap">
+                <select id="c-unit" name="unit">
+                  <option value="mah" selected>mAh</option>
+                  <option value="wh">Wh</option>
+                </select>
+              </span>
+            </label>
+          </div>
+
+          <label class="field" id="c-voltage-field" for="c-voltage">
+            <span class="field-label">Battery voltage</span>
+            <span class="input-wrap">
+              <input id="c-voltage" name="voltage" type="number" min="0" step="any" value="3.85" inputmode="decimal">
+              <span class="unit">V</span>
+            </span>
+            <span class="field-hint">Nominal voltage of a single lithium-ion cell is typically 3.7–3.87 V. Ignored when capacity is entered in Wh.</span>
+          </label>
+
+          <div class="field-row">
+            <label class="field" for="c-charger">
+              <span class="field-label">Charger output</span>
+              <span class="input-wrap">
+                <input id="c-charger" name="charger" type="number" min="0" step="any" value="25" inputmode="decimal">
+                <span class="unit">W</span>
+              </span>
+            </label>
+
+            <label class="field" for="c-efficiency">
+              <span class="field-label">Efficiency</span>
+              <span class="input-wrap">
+                <input id="c-efficiency" name="efficiency" type="number" min="1" max="100" step="any" value="85" inputmode="decimal">
+                <span class="unit">%</span>
+              </span>
+            </label>
+          </div>
+          <p class="field-hint">Charging loses some energy as heat — 80–90% is a common estimate for wired charging.</p>
+        </form>
+
+        <div class="card results" aria-live="polite">
+          <p class="result-label">Estimated time to 0 → 100%</p>
+          <p class="result-main"><span id="c-time">54 min</span></p>
+
+          <div class="stat-grid">
+            <div class="stat">
+              <span class="stat-label">Battery energy</span>
+              <strong id="c-wh">19.25 Wh</strong>
+              <span class="stat-sub" id="c-wh-detail">5,000 mAh × 3.85 V</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Effective power</span>
+              <strong id="c-eff-w">21.25 W</strong>
+              <span class="stat-sub" id="c-eff-detail">25 W × 85% efficiency</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Equivalent current</span>
+              <strong id="c-current">5,519 mA</strong>
+              <span class="stat-sub" id="c-current-sub">at battery voltage</span>
+            </div>
+          </div>
+
+          <p class="breakdown-line" id="c-breakdown">19.25 Wh ÷ 21.25 W = 0.91 hours</p>
+          <p class="fine-print">Real phones taper the charge above roughly 80% to protect the battery, so actual time is usually a little longer. Charging also stops at the battery's own limit, not the charger's — a 65 W charger can't push more than a phone accepts.</p>
+        </div>
+      </div>
+
+      <details class="notes card">
+        <summary>How this is calculated</summary>
+        <div class="notes-body">
+          <p><strong>Energy (Wh)</strong> = capacity (mAh) × voltage (V) ÷ 1,000 — or enter Wh directly. <strong>Effective power</strong> = charger output × efficiency. <strong>Time</strong> = energy ÷ effective power (hours).</p>
+          <p>Equivalent current = effective power ÷ battery voltage. This is a steady-rate estimate for a full charge; in practice the last 20% is slower, and phones cap the wattage they draw from any charger.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 3. Korea Trip Daily Budget Calculator                        -->
+    <!-- ============================================================ -->
+    <section class="tool-panel" id="panel-budget" role="tabpanel" aria-labelledby="tab-budget" tabindex="0" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="kicker">Tool 03</p>
+          <h2>Korea Trip Daily Budget Calculator</h2>
+          <p class="panel-desc">Plan a trip to South Korea in won (KRW) and see the total in US dollars, with a quick currency reference table.</p>
+        </div>
+        <a class="pill-link" href="https://everydaysmartliving-tips.blogspot.com/2026/12/essential-korea-travel-digital-tips-for.html" target="_blank" rel="noopener">
+          Related guide: Korea Travel &amp; Digital Tips <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="tool-grid">
+        <form class="card inputs" id="form-budget" novalidate>
+          <h3 class="card-title">Your trip</h3>
+
+          <div class="field-row">
+            <label class="field" for="b-days">
+              <span class="field-label">Trip length</span>
+              <span class="input-wrap">
+                <input id="b-days" name="days" type="number" min="0" step="1" value="5" inputmode="numeric">
+                <span class="unit">days</span>
+              </span>
+            </label>
+
+            <label class="field" for="b-nights">
+              <span class="field-label">Hotel nights</span>
+              <span class="input-wrap">
+                <input id="b-nights" name="nights" type="number" min="0" step="1" value="4" inputmode="numeric">
+                <span class="unit">nights</span>
+              </span>
+            </label>
+          </div>
+          <p class="field-hint">Usually one fewer night than days — the last day you're already heading home.</p>
+
+          <label class="field" for="b-food">
+            <span class="field-label">Food &amp; drinks per day</span>
+            <span class="input-wrap">
+              <span class="prefix">₩</span>
+              <input id="b-food" name="food" type="number" min="0" step="1000" value="30000" inputmode="numeric">
+              <span class="unit">/ day</span>
+            </span>
+          </label>
+
+          <label class="field" for="b-transport">
+            <span class="field-label">Local transport per day</span>
+            <span class="input-wrap">
+              <span class="prefix">₩</span>
+              <input id="b-transport" name="transport" type="number" min="0" step="1000" value="15000" inputmode="numeric">
+              <span class="unit">/ day</span>
+            </span>
+          </label>
+
+          <label class="field" for="b-admission">
+            <span class="field-label">Attractions &amp; entry fees per day</span>
+            <span class="input-wrap">
+              <span class="prefix">₩</span>
+              <input id="b-admission" name="admission" type="number" min="0" step="1000" value="10000" inputmode="numeric">
+              <span class="unit">/ day</span>
+            </span>
+          </label>
+
+          <label class="field" for="b-misc">
+            <span class="field-label">Other / shopping per day</span>
+            <span class="input-wrap">
+              <span class="prefix">₩</span>
+              <input id="b-misc" name="misc" type="number" min="0" step="1000" value="10000" inputmode="numeric">
+              <span class="unit">/ day</span>
+            </span>
+          </label>
+
+          <label class="field" for="b-lodging">
+            <span class="field-label">Lodging per night</span>
+            <span class="input-wrap">
+              <span class="prefix">₩</span>
+              <input id="b-lodging" name="lodging" type="number" min="0" step="1000" value="120000" inputmode="numeric">
+              <span class="unit">/ night</span>
+            </span>
+          </label>
+
+          <label class="field" for="b-rate">
+            <span class="field-label">Exchange rate</span>
+            <span class="input-wrap">
+              <span class="prefix">₩</span>
+              <input id="b-rate" name="rate" type="number" min="0" step="0.01" value="1400" inputmode="decimal">
+              <span class="unit">per US$1</span>
+            </span>
+            <span class="field-hint">Example rate — check today's rate and edit it to match.</span>
+          </label>
+        </form>
+
+        <div class="card results" aria-live="polite">
+          <p class="result-label">Estimated trip total</p>
+          <p class="result-main"><span id="b-total-usd">$575</span><span class="result-sub" id="b-total-krw-sub">≈ ₩805,000</span></p>
+
+          <div class="stat-grid">
+            <div class="stat">
+              <span class="stat-label">Total in KRW</span>
+              <strong id="b-total-krw">₩805,000</strong>
+              <span class="stat-sub">all categories</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Per day</span>
+              <strong id="b-perday-krw">₩161,000</strong>
+              <span class="stat-sub" id="b-perday-usd">≈ $115</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Lodging share</span>
+              <strong id="b-lodging-share">60%</strong>
+              <span class="stat-sub" id="b-nights-note">4 nights</span>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <caption class="sr-only">Trip budget breakdown</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Category</th>
+                  <th scope="col" class="num">KRW</th>
+                  <th scope="col" class="num">USD</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Food &amp; drinks</th>
+                  <td class="num" id="b-row-food">₩150,000</td>
+                  <td class="num" id="b-row-food-usd">$107.14</td>
+                </tr>
+                <tr>
+                  <th scope="row">Local transport</th>
+                  <td class="num" id="b-row-transport">₩75,000</td>
+                  <td class="num" id="b-row-transport-usd">$53.57</td>
+                </tr>
+                <tr>
+                  <th scope="row">Attractions</th>
+                  <td class="num" id="b-row-admission">₩50,000</td>
+                  <td class="num" id="b-row-admission-usd">$35.71</td>
+                </tr>
+                <tr>
+                  <th scope="row">Other / shopping</th>
+                  <td class="num" id="b-row-misc">₩50,000</td>
+                  <td class="num" id="b-row-misc-usd">$35.71</td>
+                </tr>
+                <tr>
+                  <th scope="row" id="b-row-lodging-label">Lodging (4 nights)</th>
+                  <td class="num" id="b-row-lodging">₩480,000</td>
+                  <td class="num" id="b-row-lodging-usd">$342.86</td>
+                </tr>
+                <tr class="total-row">
+                  <th scope="row">Total</th>
+                  <td class="num" id="b-row-total">₩805,000</td>
+                  <td class="num" id="b-row-total-usd">$575.00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 class="sub-title">Quick conversion reference</h4>
+          <div class="table-wrap">
+            <table class="data-table compact">
+              <caption class="sr-only">Won to dollar conversion reference</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Korean won</th>
+                  <th scope="col" class="num">US dollars</th>
+                </tr>
+              </thead>
+              <tbody id="b-conv-body">
+                <tr><th scope="row">₩10,000</th><td class="num">$7.14</td></tr>
+                <tr><th scope="row">₩50,000</th><td class="num">$35.71</td></tr>
+                <tr><th scope="row">₩100,000</th><td class="num">$71.43</td></tr>
+                <tr><th scope="row">₩500,000</th><td class="num">$357.14</td></tr>
+                <tr><th scope="row">₩1,000,000</th><td class="num">$714.29</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="fine-print">Rates shown: ₩<span id="b-rate-note">1,400</span> per US$1. Card fees and exchange spreads vary — leave a 2–5% cushion. Figures exclude international flights.</p>
+        </div>
+      </div>
+
+      <details class="notes card">
+        <summary>How this is calculated</summary>
+        <div class="notes-body">
+          <p><strong>Total</strong> = days × (food + transport + attractions + other) + nights × lodging. USD values divide every KRW amount by the exchange rate you set.</p>
+          <p>Per-day cost is the trip total divided by the number of days (including lodging). Excludes international airfare. Currency rates float daily — update the rate field before relying on the dollar figures.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- 4. Smart Discount & Unit Price Calculator                    -->
+    <!-- ============================================================ -->
+    <section class="tool-panel" id="panel-discount" role="tabpanel" aria-labelledby="tab-discount" tabindex="0" hidden>
+      <div class="panel-head">
+        <div>
+          <p class="kicker">Tool 04</p>
+          <h2>Smart Discount &amp; Unit Price Calculator</h2>
+          <p class="panel-desc">Work out the true final price after a discount and sales tax — then compare two products by the amount you actually get for your money.</p>
+        </div>
+      </div>
+
+      <div class="tool-grid">
+        <form class="card inputs" id="form-discount" novalidate>
+          <h3 class="card-title">Final price after discount &amp; tax</h3>
+
+          <label class="field" for="d-price">
+            <span class="field-label">Original price</span>
+            <span class="input-wrap">
+              <span class="prefix">$</span>
+              <input id="d-price" name="price" type="number" min="0" step="any" value="120" inputmode="decimal">
+            </span>
+          </label>
+
+          <div class="field-row">
+            <label class="field" for="d-discount">
+              <span class="field-label">Discount</span>
+              <span class="input-wrap">
+                <input id="d-discount" name="discount" type="number" min="0" max="100" step="any" value="25" inputmode="decimal">
+                <span class="unit">%</span>
+              </span>
+            </label>
+
+            <label class="field" for="d-tax">
+              <span class="field-label">Sales tax (after discount)</span>
+              <span class="input-wrap">
+                <input id="d-tax" name="tax" type="number" min="0" step="any" value="8" inputmode="decimal">
+                <span class="unit">%</span>
+              </span>
+            </label>
+          </div>
+
+          <h3 class="card-title card-title-spaced">Compare value per unit</h3>
+
+          <div class="compare-block">
+            <p class="compare-label"><span class="badge badge-a">A</span> Product A</p>
+            <div class="field-row">
+              <label class="field" for="u-a-price">
+                <span class="field-label">Price</span>
+                <span class="input-wrap">
+                  <span class="prefix">$</span>
+                  <input id="u-a-price" type="number" min="0" step="any" value="3.50" inputmode="decimal">
+                </span>
+              </label>
+              <label class="field" for="u-a-qty">
+                <span class="field-label">Size / count</span>
+                <span class="input-wrap">
+                  <input id="u-a-qty" type="number" min="0" step="any" value="12" inputmode="decimal">
+                </span>
+              </label>
+              <label class="field" for="u-a-unit">
+                <span class="field-label">Unit</span>
+                <span class="select-wrap">
+                  <select id="u-a-unit">
+                    <optgroup label="Weight">
+                      <option value="g">g</option>
+                      <option value="kg">kg</option>
+                      <option value="oz" selected>oz</option>
+                      <option value="lb">lb</option>
+                    </optgroup>
+                    <optgroup label="Volume">
+                      <option value="ml">mL</option>
+                      <option value="l">L</option>
+                      <option value="floz">fl oz</option>
+                    </optgroup>
+                    <optgroup label="Count">
+                      <option value="pcs">pieces</option>
+                      <option value="sheets">sheets</option>
+                      <option value="rolls">rolls</option>
+                      <option value="tablets">capsules / tablets</option>
+                    </optgroup>
+                  </select>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <div class="compare-block">
+            <p class="compare-label"><span class="badge badge-b">B</span> Product B</p>
+            <div class="field-row">
+              <label class="field" for="u-b-price">
+                <span class="field-label">Price</span>
+                <span class="input-wrap">
+                  <span class="prefix">$</span>
+                  <input id="u-b-price" type="number" min="0" step="any" value="5.00" inputmode="decimal">
+                </span>
+              </label>
+              <label class="field" for="u-b-qty">
+                <span class="field-label">Size / count</span>
+                <span class="input-wrap">
+                  <input id="u-b-qty" type="number" min="0" step="any" value="16" inputmode="decimal">
+                </span>
+              </label>
+              <label class="field" for="u-b-unit">
+                <span class="field-label">Unit</span>
+                <span class="select-wrap">
+                  <select id="u-b-unit">
+                    <optgroup label="Weight">
+                      <option value="g">g</option>
+                      <option value="kg">kg</option>
+                      <option value="oz" selected>oz</option>
+                      <option value="lb">lb</option>
+                    </optgroup>
+                    <optgroup label="Volume">
+                      <option value="ml">mL</option>
+                      <option value="l">L</option>
+                      <option value="floz">fl oz</option>
+                    </optgroup>
+                    <optgroup label="Count">
+                      <option value="pcs">pieces</option>
+                      <option value="sheets">sheets</option>
+                      <option value="rolls">rolls</option>
+                      <option value="tablets">capsules / tablets</option>
+                    </optgroup>
+                  </select>
+                </span>
+              </label>
+            </div>
+          </div>
+        </form>
+
+        <div class="card results" aria-live="polite">
+          <p class="result-label">Final price you pay</p>
+          <p class="result-main"><span id="d-final">$97.20</span></p>
+
+          <div class="stat-grid">
+            <div class="stat">
+              <span class="stat-label">You save</span>
+              <strong id="d-saved">$30.00</strong>
+              <span class="stat-sub" id="d-saved-pct">25% off</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">After discount</span>
+              <strong id="d-subtotal">$90.00</strong>
+              <span class="stat-sub" id="d-discount-amount">−$30.00</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Sales tax added</span>
+              <strong id="d-tax-amount-wrap">$7.20</strong>
+              <span class="stat-sub" id="d-tax-rate-note">8% of $90.00</span>
+            </div>
+          </div>
+
+          <h4 class="sub-title">Unit price comparison</h4>
+          <div class="compare-results">
+            <div class="compare-result" id="u-card-a">
+              <p class="compare-result-head"><span class="badge badge-a">A</span> <span id="u-a-summary">$3.50 for 12 oz</span></p>
+              <p class="compare-unit-price" id="u-a-unit-price">$0.29 per oz</p>
+              <p class="compare-unit-sub" id="u-a-unit-sub">$10.29 per kg · $0.0047 per g</p>
+            </div>
+            <div class="compare-result" id="u-card-b">
+              <p class="compare-result-head"><span class="badge badge-b">B</span> <span id="u-b-summary">$5.00 for 16 oz</span></p>
+              <p class="compare-unit-price" id="u-b-unit-price">$0.31 per oz</p>
+              <p class="compare-unit-sub" id="u-b-unit-sub">$11.02 per kg · $0.0050 per g</p>
+            </div>
+          </div>
+          <div class="verdict" id="u-verdict">Product A is the better value — about 6.7% cheaper per unit.</div>
+        </div>
+      </div>
+
+      <details class="notes card">
+        <summary>How this is calculated</summary>
+        <div class="notes-body">
+          <p><strong>Final price</strong> = original price × (1 − discount%) × (1 + tax%). The tax is applied to the discounted subtotal, as most US sales taxes are.</p>
+          <p><strong>Unit price</strong> = price ÷ (size converted to a common base unit). Choose matching categories (weight with weight, volume with volume, count with count) for a fair comparison. Count units (pieces, sheets, rolls, capsules) are compared one-for-one.</p>
+        </div>
+      </details>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <p class="footer-brand">Everyday Smart Tools</p>
+        <p class="footer-text">Practical calculators from the <a href="https://everydaysmartliving-tips.blogspot.com" target="_blank" rel="noopener">Everyday Smart Living Blog</a>.</p>
+      </div>
+      <p class="footer-note">Estimates are for planning only — electricity rates, exchange rates and device charging behavior vary. Your inputs stay in your browser and are never uploaded or saved.</p>
+      <p class="footer-copy">© <span id="year">2026</span> Everyday Smart Living</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
