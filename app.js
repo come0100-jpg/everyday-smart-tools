@@ -649,6 +649,14 @@
 
   var aiPurpose = 'writing';
 
+  var AI_FAMILY_LABELS = {
+    chatgpt: 'ChatGPT',
+    claude: 'Claude',
+    google: 'Google Gemini',
+    perplexity: 'Perplexity',
+    m365: 'Microsoft Copilot'
+  };
+
   function fmtMoney(v) {
     if (!isFinite(v)) return '—';
     return fmtUSD(v, 2).replace(/\.00$/, '');
@@ -765,7 +773,7 @@
     var assistantFamsKeys = Object.keys(assistantFams);
     if (assistantFamsKeys.length >= 2) {
       tips.push('You pay ' + fmtMoney(assistSpend) + '/mo for ' + assistantFamsKeys.length +
-        ' general assistants (' + assistantFamsKeys.map(function (f) { return assistantFams[f].name; }).join(', ') +
+        ' general assistants (' + assistantFamsKeys.map(function (f) { return AI_FAMILY_LABELS[f] || assistantFams[f].name; }).join(', ') +
         '). Everyday drafting, summaries and quick questions work on any one of them — keep one paid assistant and use the free tiers of the rest.');
     }
 
@@ -833,7 +841,7 @@
         callout.hidden = false;
         $('ai-annual-saving').textContent = fmtMoney(saving);
         $('ai-annual-detail').textContent =
-          'a year by switching to yearly billing · ' + yearlyNames.join(', ');
+          'a year · ' + yearlyNames.join(', ') + (yearlyNames.length === 1 ? ' offers' : ' offer') + ' yearly billing';
       } else {
         callout.hidden = true;
       }
