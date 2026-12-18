@@ -14,7 +14,7 @@ Free, privacy-friendly everyday calculators from the [Everyday Smart Living Blog
 
 ## Features
 
-- Single static page: `index.html`, `style.css`, `app.js` — no build step, no dependencies, no tracking.
+- Single static page: `index.html`, `style.css`, `app.js` — no build step, no dependencies. Page views are counted with Google Analytics 4 (`G-DNGVSZ3SN9`).
 - Everything runs client-side; calculator inputs are never uploaded or stored (only the light/dark theme preference is kept in `localStorage`).
 - Responsive layout, keyboard-accessible tabs, semantic HTML, light and dark themes.
 - SEO metadata (title, meta description, canonical, Open Graph, JSON-LD `WebApplication`, `robots.txt`, `sitemap.xml`).
